@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selectors</title>
+    <style>
+        div{
+            /* background-color: rgb(244, 5, 5); */
+        }
+        /* class sellector */
+            .red{
+                background-color: blue;
+            }
+        
+            /* id sellector */
+            #green{ background-color: aqua; 
+                    color: coral;
+            }
+        
+            /* child sellector  */
+           div > p{ background-color: black;
+                    color: rgb(3, 235, 18);
+           }
+           
+           /* descendant sellector */
+           div p{ background-color: black;
+                    color: rgb(3, 235, 18);
+           }
+           
+           /* universal sellector */
+           *{
+            margin: 0;
+            padding:0;
+           }
+           
+           /* pseudo sellector */
+           a:visited{
+            color: rgb(223, 252, 6);
+           }
+
+           a:link{
+            color: rgb(240, 5, 5);
+           }
+           
+           a:active{
+            background-color: rgb(243, 4, 4);
+           }
+
+           a:hover{
+            background-color: rgb(5, 26, 26);
+           }
+
+    </style>
+    
+</head>
+<body>
+    <div class="red">hey i am prashant
+        <article>
+            <p>
+                hey i am paragraph used desceendant sellector
+            </p>
+        </article>
+    </div>
+    <div id="green">from earth and learn sigma web development
+    <p>
+        hello i am paragraph used child sellector
+    </p>   
+    </div>
+    <a target="_blank" href="https://www.google.com">Open to Google</a>
+    <a target="_blank" href="https://www.facebook.com">Open to facebook</a>
+    <a target="_blank" href="https://www.codewithharry.com">Open to codewithharry</a>
+</body>
+</html>

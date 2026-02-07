@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Boxmodel</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        .box{
+            background-color: aqua;
+        }
+        .box1{
+            color: black;
+            padding: 25px;
+            border: 2px solid rgb(37, 5, 247);
+            margin: 10px;
+            height: 100px;
+        }
+        .box2{
+            color: red;
+            padding: 25px ;
+            border:2px solid rgb(4, 4, 20) ;
+            margin: 10px;
+            /* contant height 100px */
+            height: 100px; 
+            /* contant+padding+border+margin=100  */
+            box-sizing: border-box;
+            
+
+             
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">this is box 1</div>
+    <div class="box box2">this is box 2</div>
+</body>
+</html>
